@@ -11,9 +11,7 @@ If you don't want to run the Python scripts, you can download a Windows .exe fil
 
 ## Upcoming features
 * Save/load window size/position
-* Optional rerolls with customizable triggers
 * Save/load test outcomes
 * Export outcomes in graph and text form
 * Pick models from predefined lists instead of building everything by hand
-* A/B testing to compare variation in outcomes for specific changes
 * Better exception handling/input validation
